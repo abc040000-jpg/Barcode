@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102a43">
+<title>Please Select Your Options</title>
+<style>
+:root{color-scheme:light;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:linear-gradient(135deg,#eaf3ff,#f5f7fb);padding:24px;color:#102a43}
+main{width:min(100%,440px);background:#fff;border-radius:24px;padding:30px 24px;box-shadow:0 18px 55px #16324f20;text-align:center}
+h1{font-size:clamp(1.6rem,5vw,2rem);margin:0 0 8px}p{color:#526477;line-height:1.55;margin:0 0 24px}
+.action{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:17px 18px;border:0;border-radius:14px;color:white;font-size:1.05rem;font-weight:700;text-decoration:none;cursor:pointer;margin-top:14px}
+.wa{background:#20b85a}.wifi{background:#1769aa}.action:focus-visible{outline:3px solid #f2b84b;outline-offset:3px}
+#wifiPanel{display:none;margin-top:22px;padding:20px 14px;border:1px solid #dbe5ef;border-radius:16px;background:#f8fbff}
+#wifiPanel img{width:min(100%,230px);height:auto;background:white;padding:8px;border-radius:10px}
+.details{margin:12px 0 0;color:#263b50;font-size:.95rem;overflow-wrap:anywhere}
+.small{font-size:.82rem;color:#607286;margin-top:14px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Please Select Your Options</h1>
+  <p>Choose one of the options below to continue.</p>
+  <a class="action wa" href="https://wa.me/8801839444411" target="_blank" rel="noopener">💬 Open WhatsApp</a>
+  <button class="action wifi" type="button" id="wifiButton" aria-expanded="false" aria-controls="wifiPanel">📶 Connect to Wi-Fi</button>
+  <section id="wifiPanel" aria-live="polite">
+    <strong>Scan this Wi-Fi QR code with your device camera</strong><br><br>
+    <img src="wifi_qr.png" alt="Wi-Fi QR code for network SHAHIN">
+    <div class="details"><strong>Network:</strong> SHAHIN<br><strong>Password:</strong> 01722020</div>
+    <p class="small">If your phone cannot scan the code shown on its own screen, open Wi-Fi settings and enter the network name and password manually. Your device may ask you to confirm the connection.</p>
+  </section>
+  <p class="small">WhatsApp opens a chat with the supplied number. Wi-Fi connection requires confirmation on your device.</p>
+</main>
+<script>
+const btn=document.getElementById('wifiButton');
+const panel=document.getElementById('wifiPanel');
+btn.addEventListener('click',()=>{
+  const open=panel.style.display==='block';
+  panel.style.display=open?'none':'block';
+  btn.setAttribute('aria-expanded',String(!open));
+});
+</script>
+</body>
+</html>

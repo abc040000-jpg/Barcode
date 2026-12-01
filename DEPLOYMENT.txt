@@ -1,0 +1,25 @@
+SHAHIN – Two-option QR landing page
+
+FILES
+- index.html: landing page with WhatsApp and Wi-Fi options
+- wifi_qr.png: Wi-Fi QR for network SHAHIN
+
+IMPORTANT
+The main QR code must point to the public URL of index.html. A QR code pointing to a local file on your computer will not work for other people. After publishing the folder, create the main QR code from your public website URL.
+
+DEPLOY WITH NETLIFY (simple method)
+1. Open https://app.netlify.com/drop in a browser.
+2. Drag and drop the whole folder named shahin_two_option_qr (or upload its ZIP contents).
+3. Netlify will publish it and give you a public URL ending in netlify.app.
+4. Open that URL on your phone and test both buttons.
+5. Create the MAIN QR code from that public URL using a QR-code generator, then download/print it.
+6. Keep index.html and wifi_qr.png together in the same published folder.
+
+WHATSAPP
+The button opens https://wa.me/8801839444411 (Bangladesh country code added).
+
+WI-FI LIMITATION
+A webpage cannot silently connect a phone to Wi-Fi. The Wi-Fi button reveals a separate Wi-Fi QR code and the credentials; the user scans it with another device or enters them manually and confirms connection. Some phones may support scanning a QR displayed on another screen.
+
+SECURITY
+Anyone who can open the page can see the Wi-Fi password. Share the main QR only with people you want to have network access. Change the Wi-Fi password if it has been exposed.
